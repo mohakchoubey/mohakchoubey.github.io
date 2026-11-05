@@ -32,6 +32,12 @@
     }, { threshold: 0.15 });
 
     document.querySelectorAll('.rv, [data-count]').forEach(function (el) { io.observe(el); });
+
+    // Safety net: content stays hidden until its reveal fires. If that never happens,
+    // show everything after 1.5 seconds so no section looks empty.
+    setTimeout(function () {
+        document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('in'); });
+    }, 1500);
   }
 
   window.Reveal = { init: init, countUp: countUp };
