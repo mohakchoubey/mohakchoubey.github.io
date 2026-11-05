@@ -6,290 +6,15 @@
 <meta name="description" content="Mohak Choubey, developer. Websites, 150 free online tools, and experiments.">
 <meta name="google-site-verification" content="xrZFu5cpuycZgitIQWcRT0DmD7er9zSVNmzWktTYs10">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd23f'/%3E%3Cpath d='M14 48V16h7l11 18 11-18h7v32h-7V31l-11 17-11-17v17z' fill='%2317173a'/%3E%3C/svg%3E">
 <title>Mohak Choubey — Developer</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd23f'/%3E%3Cpath d='M14 48V16h7l11 18 11-18h7v32h-7V31l-11 17-11-17v17z' fill='%2317173a'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://mohakchoubey.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Manrope:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-<script>
-  (function () {
-    var saved = null;
-    try { saved = localStorage.getItem('theme'); } catch (e) {}
-    var theme = saved || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    document.documentElement.setAttribute('data-theme', theme);
-  })();
-</script>
-
-<style>
-  :root {
-    --paper: #f4efe3;
-    --paper-2: #ebe4d2;
-    --ink: #17173a;
-    --ink-soft: #4d4d6b;
-    --pink: #ff5c8a;
-    --blue: #2f4bff;
-    --yellow: #ffd23f;
-    --card: #fffdf7;
-    --shadow: #17173a;
-    --on-accent: #17173a;
-    --blue-ink: #fffdf7;
-    --band-bg: #17173a;
-    --band-fg: #f4efe3;
-    --num-fill: #ebe4d2;
-    --hl: #ffd23f;
-    --hl-ink: #17173a;
-    --contact-bg: #ebe4d2;
-    --contact-fg: #17173a;
-    --contact-em: #2f4bff;
-    color-scheme: light;
-  }
-    :root[data-theme="dark"] {
-    --paper: #101010;
-    --paper-2: #1a1a1a;
-    --ink: #f2efe8;
-    --ink-soft: #a9a7a1;
-    --pink: #ff7aa2;
-    --blue: #7d90ff;
-    --yellow: #ffd23f;
-    --card: #1c1c1c;
-    --shadow: #000000;
-    --on-accent: #111111;
-    --blue-ink: #0a0a0a;
-    --band-bg: #0a0a0a;
-    --band-fg: #f2efe8;
-    --num-fill: transparent;
-    --hl: rgba(255,210,63,0.24);
-    --hl-ink: #f2efe8;
-    --contact-bg: #161616;
-    --contact-fg: #f2efe8;
-    --contact-em: #f2efe8;
-    color-scheme: dark;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    font-size: 16px; line-height: 1.6; overflow-x: hidden;
-    transition: background-color .5s ease, color .5s ease;
-  }
-  a { color: inherit; text-decoration: none; }
-  :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
-  .wrap { width: min(1140px, 92%); margin: 0 auto; }
-  .mono { font-family: 'Space Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: .04em; }
-
-  /* ── top bar ── */
-  header.top {
-    position: sticky; top: 0; z-index: 40;
-    background: var(--paper); border-bottom: 2px solid var(--ink);
-    transition: background-color .5s ease;
-  }
-  header.top .wrap { height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-  .brand { font-family: 'Fraunces', serif; font-weight: 800; font-size: 22px; letter-spacing: -.01em; }
-  .brand span { color: var(--pink); }
-  nav.main { display: flex; gap: 22px; }
-  nav.main a { font-size: 14px; font-weight: 700; position: relative; }
-  nav.main a:hover { color: var(--pink); }
-
-  .toggle {
-    width: 44px; height: 44px; border: 2px solid var(--ink); border-radius: 10px;
-    background: var(--yellow); color: var(--on-accent); cursor: pointer; display: grid; place-items: center;
-    box-shadow: 3px 3px 0 var(--ink); transition: transform .15s ease, box-shadow .15s ease;
-    flex-shrink: 0;
-  }
-  .toggle:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--ink); }
-  .toggle:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--ink); }
-  .toggle svg { width: 20px; height: 20px; }
-  .toggle .moon { display: none; }
-  :root[data-theme="dark"] .toggle .sun { display: none; }
-  :root[data-theme="dark"] .toggle .moon { display: block; }
-
-  /* ── hero ── */
-  .hero { padding: 84px 0 70px; position: relative; }
-  .hero-top { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 36px; flex-wrap: wrap; }
-  .tag-line { display: inline-flex; gap: 10px; align-items: center; border: 2px solid var(--ink); border-radius: 999px; padding: 6px 14px; background: var(--card); }
-  .tag-line i { width: 10px; height: 10px; border-radius: 50%; background: var(--pink); display: inline-block; }
-
-  .hero h1 {
-    font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(58px, 11vw, 150px);
-    line-height: .95; letter-spacing: -.03em;
-  }
-  .hero h1 .row { display: block; }
-  .wipe { display: inline-block; clip-path: inset(0 100% 0 0); animation: wipe .9s cubic-bezier(.7,0,.2,1) forwards; }
-  .wipe.d1 { animation-delay: .15s; }
-  .hero h1 em { font-style: italic; color: var(--blue); }
-  .hero h1 .dot { color: var(--pink); }
-  @keyframes wipe { to { clip-path: inset(0 0 0 0); } }
-
-  .hero-foot { margin-top: 40px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: end; }
-  .hero-foot p { font-size: 20px; max-width: 480px; color: var(--ink-soft); }
-  .btns { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px;
-    border: 2px solid var(--ink); border-radius: 12px; background: var(--card); color: var(--ink);
-    font-weight: 700; font-size: 15px; box-shadow: 4px 4px 0 var(--shadow);
-    transition: transform .15s ease, box-shadow .15s ease;
-  }
-  .btn:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 var(--shadow); }
-  .btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--shadow); }
-  .btn.fill { background: var(--pink); color: #17173a; }
-  :root[data-theme="dark"] .btn.fill { color: #17173a; }
-
-  /* stat stickers */
-  .stickers { display: flex; gap: 14px; justify-content: flex-end; flex-wrap: wrap; }
-  .sticker {
-    width: 138px; height: 138px; border: 2px solid var(--ink); border-radius: 50%;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-    background: var(--yellow); color: #17173a; box-shadow: 4px 4px 0 var(--shadow);
-    transform: rotate(-6deg); transition: transform .4s cubic-bezier(.3,1.6,.5,1);
-  }
-  .sticker:nth-child(2) { background: var(--blue); color: var(--blue-ink); transform: rotate(5deg) translateY(18px); }
-  .sticker:nth-child(3) { background: var(--pink); transform: rotate(-3deg); }
-  .sticker:hover { transform: rotate(0) scale(1.08); }
-  .sticker b { font-family: 'Fraunces', serif; font-size: 42px; line-height: 1; font-weight: 800; }
-  .sticker span { font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; margin-top: 4px; }
-
-  /* ── section scaffolding ── */
-  section.block { padding: 96px 0; border-top: 2px solid var(--ink); }
-  .kicker { font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--pink); margin-bottom: 14px; font-weight: 700; }
-  h2.h { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(42px, 6vw, 78px); line-height: 1; letter-spacing: -.03em; margin-bottom: 28px; }
-  h2.h em { font-style: italic; color: var(--blue); font-weight: 500; }
-
-  /* reveal: wipe up from the bottom */
-  .rv { clip-path: inset(100% 0 0 0); transition: clip-path .9s cubic-bezier(.7,0,.2,1); }
-  .rv.in { clip-path: inset(0 0 0 0); }
-  .rv.d1 { transition-delay: .12s; }
-  .rv.d2 { transition-delay: .24s; }
-  .rv.d3 { transition-delay: .36s; }
-
-  /* ── about ── */
-  .about { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: start; }
-  .about p { color: var(--ink-soft); font-size: 18px; }
-  .about p + p { margin-top: 18px; }
-  .about p strong { color: var(--ink); }
-  .about p strong.underline { color: var(--hl-ink); }
-  .underline { background: linear-gradient(transparent 62%, var(--hl) 62%, var(--hl) 92%, transparent 92%); padding: 0 2px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-  .chips span {
-    font-weight: 700; font-size: 14px; padding: 7px 13px; border: 2px solid var(--ink); border-radius: 999px;
-    background: var(--card); transition: transform .2s ease, background .2s;
-  }
-  .chips span:nth-child(3n+1) { background: var(--yellow); color: #17173a; }
-  .chips span:nth-child(3n+2) { background: var(--pink); color: #17173a; }
-  .chips span:hover { transform: rotate(-4deg) scale(1.05); }
-
-  /* ── project cards ── */
-  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
-  .pcard {
-    background: var(--card); border: 2px solid var(--ink); border-radius: 18px; padding: 26px;
-    box-shadow: 8px 8px 0 var(--shadow); display: flex; flex-direction: column; gap: 10px;
-    transition: transform .2s ease, box-shadow .2s ease; position: relative;
-  }
-  .pcard:hover { transform: translate(-4px,-4px); box-shadow: 12px 12px 0 var(--pink); }
-  .pcard:active { transform: translate(2px,2px); box-shadow: 2px 2px 0 var(--shadow); }
-  .pcard .top { display: flex; justify-content: space-between; align-items: center; }
-  .pcard .cat {
-    font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; text-transform: uppercase;
-    background: var(--blue); color: var(--blue-ink); padding: 3px 9px; border-radius: 6px;
-  }
-  .pcard:nth-child(3n+2) .cat { background: var(--pink); color: #17173a; }
-  .pcard:nth-child(3n+3) .cat { background: var(--yellow); color: #17173a; }
-  .pcard .num { font-family: 'Fraunces', serif; font-size: 40px; font-weight: 800; color: var(--pink); line-height: 1; }
-  .pcard h3 { font-family: 'Fraunces', serif; font-weight: 800; font-size: 30px; letter-spacing: -.02em; line-height: 1.1; }
-  .pcard p { color: var(--ink-soft); font-size: 15px; flex: 1; }
-  .pcard .go { font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; margin-top: 4px; }
-  .pcard:hover .go { color: var(--pink); }
-
-  /* ── tools: ticket cards ── */
-  .tools-band { background: var(--band-bg); color: var(--band-fg); border-top: 2px solid var(--ink); }
-  .tools-band .kicker { color: var(--yellow); }
-  .tools-band h2.h em { color: var(--pink); }
-  .tools-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 44px; }
-  .big-num { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(110px, 18vw, 220px); line-height: .8; color: var(--yellow); letter-spacing: -.05em; }
-  .tickets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .ticket {
-    position: relative; background: var(--card); color: var(--ink); padding: 26px 24px 22px;
-    border-radius: 14px; display: flex; flex-direction: column; gap: 10px; min-height: 200px;
-    transition: transform .25s cubic-bezier(.3,1.5,.5,1);
-    /* notched ticket edge */
-    -webkit-mask: radial-gradient(circle 12px at 0 var(--notch, 62%), transparent 98%, #000) left / 51% 100% no-repeat,
-                  radial-gradient(circle 12px at 100% var(--notch, 62%), transparent 98%, #000) right / 51% 100% no-repeat;
-            mask: radial-gradient(circle 12px at 0 var(--notch, 62%), transparent 98%, #000) left / 51% 100% no-repeat,
-                  radial-gradient(circle 12px at 100% var(--notch, 62%), transparent 98%, #000) right / 51% 100% no-repeat;
-  }
-  .ticket::after { content: ''; position: absolute; inset: 0; border-radius: 14px; pointer-events: none; box-shadow: inset 0 0 0 2px var(--ink); }
-  .ticket:hover { transform: rotate(-1.5deg) translateY(-6px); }
-  .ticket .n { font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; color: var(--pink); }
-  .ticket .count { font-family: 'Fraunces', serif; font-size: 56px; font-weight: 800; line-height: 1; letter-spacing: -.03em; color: var(--ink); }
-  .ticket h3 { font-weight: 800; font-size: 18px; }
-  .ticket p { font-size: 14px; color: var(--ink-soft); }
-  .ticket .ex { margin-top: auto; font-family: 'Space Mono', monospace; font-size: 12px; color: var(--ink); opacity: .75; border-top: 2px dashed var(--ink); padding-top: 10px; }
-  .tools-cta { margin-top: 44px; }
-  .btn.light { background: var(--yellow); color: #17173a; }
-  :root[data-theme="dark"] .btn.light { color: #17173a; }
-  .tools-band .btn { box-shadow: 4px 4px 0 var(--pink); border-color: var(--band-fg); color: var(--band-fg); background: transparent; }
-  .tools-band .btn.light { background: var(--yellow); color: var(--on-accent); border-color: var(--yellow); }
-
-  /* ── experiments: wobbly stickers ── */
-  .exps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 10px; }
-  .exp {
-    padding: 22px 20px; border: 2px solid var(--ink); border-radius: 16px; background: var(--card);
-    box-shadow: 5px 5px 0 var(--shadow); transition: transform .35s cubic-bezier(.3,1.6,.5,1);
-    display: flex; flex-direction: column; gap: 6px;
-  }
-  .exp:nth-child(odd) { transform: rotate(-2deg); }
-  .exp:nth-child(even) { transform: rotate(2deg); }
-  .exp:hover { transform: rotate(0) scale(1.05); }
-  .exp:nth-child(1) { background: var(--yellow); color: #17173a; }
-  .exp:nth-child(2) { background: var(--pink); color: #17173a; }
-  .exp:nth-child(3) { background: var(--blue); color: var(--blue-ink); }
-  .exp:nth-child(4) { background: var(--card); color: var(--ink); }
-  .exp b { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 800; line-height: 1.1; }
-  .exp span { font-size: 14px; opacity: .85; }
-  .exp-all { margin-top: 34px; }
-
-  /* ── contact ── */
-  .contact { background: var(--contact-bg); color: var(--contact-fg); border-top: 2px solid var(--ink); }
-    .contact .kicker { color: var(--contact-em); }
-  .contact h2.h { font-size: clamp(56px, 10vw, 130px); }
-  .contact h2.h em { color: var(--contact-em); }
-  .contact .btns .btn { background: var(--card); color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
-  .contact .btns .btn:hover { box-shadow: 6px 6px 0 var(--ink); }
-  .contact .btns .btn.dark { background: var(--ink); color: var(--paper); }
-  .contact .btns .btn.dark { box-shadow: 4px 4px 0 #fffdf7; }
-
-  footer.end { padding: 26px 0; background: var(--paper); }
-  footer.end .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 14px; color: var(--ink-soft); }
-
-  @media (max-width: 960px) {
-    .hero-foot { grid-template-columns: 1fr; }
-    .stickers { justify-content: flex-start; }
-    .about { grid-template-columns: 1fr; gap: 30px; }
-    .tickets { grid-template-columns: 1fr 1fr; }
-    .exps { grid-template-columns: 1fr 1fr; }
-    nav.main a.hide-md { display: none; }
-  }
-  @media (max-width: 640px) {
-    nav.main { gap: 14px; }
-    nav.main a { font-size: 13px; }
-    .projects { grid-template-columns: 1fr; }
-    .tickets { grid-template-columns: 1fr; }
-    .exps { grid-template-columns: 1fr; }
-    .sticker { width: 110px; height: 110px; }
-    .sticker b { font-size: 32px; }
-    section.block { padding: 72px 0; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .wipe { clip-path: none; }
-    .rv { clip-path: none; }
-  }
-</style>
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/theme-init.js"></script>
 </head>
 <body>
 
@@ -330,8 +55,7 @@
         <p>I'm a developer who builds websites, free tools and small experiments, then puts them online for anyone to use.</p>
         <div class="btns">
           <a class="btn fill" href="#work">See my work →</a>
-          <a class="btn" href="https://github.com/mohakdev1220" target="_blank" rel="noopener">GitHub · mohakdev1220</a>
-          <a class="btn" href="https://github.com/mohakchoubey" target="_blank" rel="noopener">GitHub · mohakchoubey</a>
+          <span id="heroLinks" class="links-inline"></span>
         </div>
       </div>
       <div class="stickers">
@@ -363,68 +87,7 @@
   <div class="wrap">
     <p class="kicker rv">Selected work</p>
     <h2 class="h rv">Websites &amp; <em>apps</em></h2>
-    <div class="projects">
-      <a class="pcard rv" href="https://track.mohaktools.com" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Analytics</span><span class="num">01</span></div>
-        <h3>Track</h3>
-        <p>A daily tracker for habits, goals, study and deep-work sessions, with charts. Export as JSON, PDF, CSV or text.</p>
-        <span class="go">track.mohaktools.com ↗</span>
-      </a>
-      <a class="pcard rv d1" href="https://mohakdev1220.github.io/personel_os/" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Productivity</span><span class="num">02</span></div>
-        <h3>Nexus OS</h3>
-        <p>One dashboard for tasks, notes, a journal, planner, habits, goals, gym log, files, PDF tools and an AI chatbot.</p>
-        <span class="go">mohakdev1220.github.io/personel_os ↗</span>
-      </a>
-      <a class="pcard rv" href="https://mohakdev1220.github.io/finance" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Finance</span><span class="num">03</span></div>
-        <h3>FinFlow</h3>
-        <p>Transactions, monthly budgets, analytics, an EMI calculator, and CSV import and export.</p>
-        <span class="go">mohakdev1220.github.io/finance ↗</span>
-      </a>
-      <a class="pcard rv d1" href="https://mohakdev1220.github.io/formulas/" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Education</span><span class="num">04</span></div>
-        <h3>Sutra</h3>
-        <p>A searchable reference of NCERT Class 6 to 12 formulas, with typeset maths and a breakdown of each symbol.</p>
-        <span class="go">mohakdev1220.github.io/formulas ↗</span>
-      </a>
-      <a class="pcard rv" href="https://interesting-fact.github.io/" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Education</span><span class="num">05</span></div>
-        <h3>Facts</h3>
-        <p>About 570 facts on space, animals, aviation, history, food and more, arranged by topic.</p>
-        <span class="go">interesting-fact.github.io ↗</span>
-      </a>
-      <a class="pcard rv d1" href="https://mohakdev1220.github.io/telebey" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Social</span><span class="num">06</span></div>
-        <h3>Telebey</h3>
-        <p>Real-time messaging with group chats, reactions, saved messages, Google sign-in and phone OTP login.</p>
-        <span class="go">mohakdev1220.github.io/telebey ↗</span>
-      </a>
-      <a class="pcard rv" href="https://mohakdev1220.github.io/dailyecho" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Productivity</span><span class="num">07</span></div>
-        <h3>Daily Echo</h3>
-        <p>A private journal for notes and memories. Keep entries on your device, or sign in with Google to sync.</p>
-        <span class="go">mohakdev1220.github.io/dailyecho ↗</span>
-      </a>
-      <a class="pcard rv d1" href="https://mohakdev1220.github.io/chromeportal" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Utility</span><span class="num">08</span></div>
-        <h3>Chrome Portal</h3>
-        <p>Organise your favourite sites into folders and shortcuts. No login needed; Google sign-in is optional.</p>
-        <span class="go">mohakdev1220.github.io/chromeportal ↗</span>
-      </a>
-      <a class="pcard rv" href="https://mohakdev1220.github.io/youtube-search/" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Utility</span><span class="num">09</span></div>
-        <h3>StudioSearch</h3>
-        <p>Search YouTube, YouTube Music and Shorts from a plain page that skips the homepage feed.</p>
-        <span class="go">mohakdev1220.github.io/youtube-search ↗</span>
-      </a>
-      <a class="pcard rv d1" href="https://mohakchoubey.github.io/mohaktube/" target="_blank" rel="noopener">
-        <div class="top"><span class="cat">Media</span><span class="num">10</span></div>
-        <h3>MohakTube</h3>
-        <p>A video site for my YouTube videos, played through YouTube's own embed so nothing is re-hosted.</p>
-        <span class="go">mohakchoubey.github.io/mohaktube ↗</span>
-      </a>
-    </div>
+    <div class="projects" id="projectList"></div>
   </div>
 </section>
 
@@ -438,50 +101,7 @@
       <div class="big-num rv d1" data-count="150">0</div>
     </div>
 
-    <div class="tickets">
-      <div class="ticket rv" style="--notch:62%">
-        <span class="n">#34</span>
-        <span class="count">34</span>
-        <h3>Calculators</h3>
-        <p>Scientific, EMI, SIP, income tax, GST, BMI, age and date calculators.</p>
-        <span class="ex">Loan EMI · GST · Income Tax</span>
-      </div>
-      <div class="ticket rv d1" style="--notch:50%">
-        <span class="n">#30</span>
-        <span class="count">30</span>
-        <h3>Developer tools</h3>
-        <p>JSON formatter, regex tester, Base64, JWT decoder, hashes and colour tools.</p>
-        <span class="ex">JSON · Regex · UUID</span>
-      </div>
-      <div class="ticket rv d2" style="--notch:70%">
-        <span class="n">#26</span>
-        <span class="count">26</span>
-        <h3>Text tools</h3>
-        <p>Word counter, case converter, diff checker, readability score and find and replace.</p>
-        <span class="ex">Word Counter · Diff · Slug</span>
-      </div>
-      <div class="ticket rv" style="--notch:40%">
-        <span class="n">#23</span>
-        <span class="count">23</span>
-        <h3>Everyday utilities</h3>
-        <p>Password generator, QR codes, image tools, PDF merge and split, and a random picker.</p>
-        <span class="ex">Password · QR · PDF Merge</span>
-      </div>
-      <div class="ticket rv d1" style="--notch:58%">
-        <span class="n">#20</span>
-        <span class="count">20</span>
-        <h3>Converters</h3>
-        <p>Units, live currency rates, time zones, data storage and number systems.</p>
-        <span class="ex">Currency · Length · Weight</span>
-      </div>
-      <div class="ticket rv d2" style="--notch:48%">
-        <span class="n">#17</span>
-        <span class="count">17</span>
-        <h3>Time &amp; productivity</h3>
-        <p>Pomodoro, stopwatch, alarm, habit tracker, to-do list and a meeting planner.</p>
-        <span class="ex">Pomodoro · Habits · Alarm</span>
-      </div>
-    </div>
+    <div class="tickets" id="toolList"></div>
 
     <div class="tools-cta rv">
       <a class="btn light" href="https://mohaktools.com/tools/" target="_blank" rel="noopener">Open the full directory →</a>
@@ -493,12 +113,7 @@
   <div class="wrap">
     <p class="kicker rv">Experiments</p>
     <h2 class="h rv">Play &amp; <em>prototype.</em></h2>
-    <div class="exps">
-      <a class="exp rv" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener"><b>Visualisations</b><span>Solar system, rain, proximity</span></a>
-      <a class="exp rv d1" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener"><b>Games</b><span>Projectile physics, BMW REVV</span></a>
-      <a class="exp rv d2" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener"><b>Camera AI</b><span>Mood mirror, study helper</span></a>
-      <a class="exp rv d3" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener"><b>WebRTC</b><span>Browser-to-browser chat</span></a>
-    </div>
+    <div class="exps" id="expList"></div>
     <div class="exp-all rv"><a class="btn" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener">All 15 experiments →</a></div>
   </div>
 </section>
@@ -507,10 +122,7 @@
   <div class="wrap">
     <p class="kicker rv">Contact</p>
     <h2 class="h rv">Let's <em>build</em><br>something.</h2>
-    <div class="btns rv">
-      <a class="btn" href="https://github.com/mohakdev1220" target="_blank" rel="noopener">GitHub · mohakdev1220</a>
-      <a class="btn dark" href="https://github.com/mohakchoubey" target="_blank" rel="noopener">GitHub · mohakchoubey</a>
-    </div>
+    <div class="btns rv" id="contactLinks"></div>
   </div>
 </section>
 
@@ -523,60 +135,11 @@
   </div>
 </footer>
 
-<script>
-  (function () {
-    var root = document.documentElement;
-    var KEY = 'theme';
-    var mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-    var toggle = document.getElementById('themeToggle');
-
-    function setTheme(t) { root.setAttribute('data-theme', t); }
-
-    if (mql) {
-      var onSystemChange = function (e) {
-        var saved = null;
-        try { saved = localStorage.getItem(KEY); } catch (err) {}
-        if (!saved) setTheme(e.matches ? 'dark' : 'light');
-      };
-      if (mql.addEventListener) mql.addEventListener('change', onSystemChange);
-      else if (mql.addListener) mql.addListener(onSystemChange);
-    }
-
-    toggle.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      setTheme(next);
-      try { localStorage.setItem(KEY, next); } catch (err) {}
-    });
-
-    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function countUp(el) {
-      var target = +el.getAttribute('data-count');
-      if (reduce) { el.textContent = target; return; }
-      var start = null, dur = 1300;
-      function step(ts) {
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / dur, 1);
-        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-        if (p < 1) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    }
-
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        if (e.target.hasAttribute('data-count') && !e.target.dataset.done) {
-          e.target.dataset.done = '1';
-          countUp(e.target);
-        }
-        io.unobserve(e.target);
-      });
-    }, { threshold: 0.15 });
-
-    document.querySelectorAll('.rv, [data-count]').forEach(function (el) { io.observe(el); });
-    document.querySelectorAll('.sticker b[data-count]').forEach(function (el) { el.dataset.done = '1'; countUp(el); });
-  })();
-</script>
+<!-- Scripts load in order after the page is parsed. main.js runs last. -->
+<script src="js/data.js" defer></script>
+<script src="js/theme.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/reveal.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
