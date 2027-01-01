@@ -1,1 +1,3 @@
-VILLAINS ARE NOT BORN, THEY ARE MADE BY THE SOCIETY
+I am mohak choubey, I create websites which are useful and nothing else. 
+contact me here : mohakchoubey@gmail.com
+I am active on my own messaging website at : https://socialpause.github.io/
