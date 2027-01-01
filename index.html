@@ -1,145 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mohak Choubey, developer. Websites, 150 free online tools, and experiments.">
-<meta name="google-site-verification" content="xrZFu5cpuycZgitIQWcRT0DmD7er9zSVNmzWktTYs10">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Mohak Choubey — Developer</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd23f'/%3E%3Cpath d='M14 48V16h7l11 18 11-18h7v32h-7V31l-11 17-11-17v17z' fill='%2317173a'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://mohakchoubey.github.io/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Manrope:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="css/styles.css">
-<script src="js/theme-init.js"></script>
+<meta name="description" content="Mohak — a student who loves mathematics, physics and AI, building projects to solve real problems.">
+<title>Mohak — Projects</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f7f5;--card:#fff;--fg:#171717;--muted:#686868;--line:#e5e5e1;--max:820px}
+@media(prefers-color-scheme:dark){:root{--bg:#111110;--card:#1a1a18;--fg:#f1f1ed;--muted:#a5a59e;--line:#30302d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}header{text-align:center;padding:76px 0 58px}.eyebrow{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:650}
+h1{font-size:clamp(2.8rem,8vw,5rem);letter-spacing:-.065em;line-height:1.04;margin:17px 0 14px}.intro{max-width:630px;margin:auto;color:var(--muted);font-size:1.08rem}.intro strong{color:var(--fg);font-weight:600}
+hr{border:0;border-top:1px solid var(--line)}main{padding:42px 0 70px}.heading{text-align:center;margin-bottom:28px}h2{font-size:1.45rem;letter-spacing:-.035em;margin:0 0 5px}.heading p{color:var(--muted);margin:0;font-size:.94rem}
+.projects{display:grid;gap:14px}.project{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}h3{font-size:1.15rem;letter-spacing:-.025em;margin:0}.kind{font-size:.78rem;color:var(--muted)}.project p{color:var(--muted);margin:10px 0 16px}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem;font-weight:600}.links a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}.links a:hover{border-color:var(--fg)}
+.note{max-width:660px;text-align:center;margin:42px auto 0;color:var(--muted);font-size:.94rem}.note strong{color:var(--fg);font-weight:600}footer{border-top:1px solid var(--line);padding:24px 0 32px;text-align:center;color:var(--muted);font-size:.82rem}
+@media(max-width:560px){header{padding:58px 0 42px}main{padding-top:34px}.project{padding:19px}.top{display:block}.kind{display:block;margin-top:3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top">Mohak<span>.</span></a>
-    <nav class="main">
-      <a href="#work">Work</a>
-      <a href="#tools">Tools</a>
-      <a class="hide-md" href="#experiments">Experiments</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="toggle" id="themeToggle" type="button" aria-label="Switch between light and dark theme">
-      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-      </svg>
-      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-      </svg>
-    </button>
-  </div>
+<header class="wrap">
+<div class="eyebrow">A little about me</div>
+<h1>Hi, I'm Mohak.</h1>
+<p class="intro">I'm a student who loves <strong>Mathematics, Physics and AI</strong>. I want to keep growing in these fields, build things that solve real problems, and work towards the big dreams I have.</p>
 </header>
-
-<main id="top">
-
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-top">
-      <span class="tag-line mono"><i></i> Websites · Tools · Experiments</span>
-    </div>
-    <h1>
-      <span class="row"><span class="wipe">Mohak</span></span>
-      <span class="row"><span class="wipe d1"><em>Choubey</em></span><span class="dot">.</span></span>
-    </h1>
-    <div class="hero-foot">
-      <div>
-        <p>I'm a developer who builds websites, free tools and small experiments, then puts them online for anyone to use.</p>
-        <div class="btns">
-          <a class="btn fill" href="#work">See my work →</a>
-          <span id="heroLinks" class="links-inline"></span>
-        </div>
-      </div>
-      <div class="stickers">
-        <div class="sticker"><b data-count="10">0</b><span>Live sites</span></div>
-        <div class="sticker"><b data-count="150">0</b><span>Tools</span></div>
-        <div class="sticker"><b data-count="15">0</b><span>Experiments</span></div>
-      </div>
-    </div>
-  </div>
+<hr>
+<main class="wrap">
+<div class="heading"><h2>Things I've built</h2><p>Every project started with something I wanted to solve or try.</p></div>
+<section class="projects" aria-label="Projects">
+<article class="project">
+<div class="top"><h3>SocialPause</h3><span class="kind">A different way to connect</span></div>
+<p>Instagram and other social platforms can become hard to step away from. I wanted to explore a simpler way to communicate, so I built SocialPause around the idea of reducing the noise and making conversations more intentional.</p>
+<div class="links"><a href="https://socialpause.github.io/" target="_blank" rel="noopener">Live project ↗</a><a href="https://github.com/socialpause" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>MohakTools</h3><span class="kind">Free online tools</span></div>
+<p>I wanted useful tools that were easy to access, so I started building them for myself and making them available to everyone. MohakTools is still growing, with calculators, converters and tools for everyday tasks.</p>
+<div class="links"><a href="https://mohaktools.com/" target="_blank" rel="noopener">Live project ↗</a><a href="https://github.com/mohaktools/mohaktools.github.io" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>Track</h3><span class="kind">Personal activity tracker</span></div>
+<p>I wanted to track my own activity, so I made Track. I've been using it since April 2026. It helps me keep an eye on my activity and look back at my progress.</p>
+<div class="links"><a href="https://track.mohaktools.com/" target="_blank" rel="noopener">Live project ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>DailyEcho</h3><span class="kind">Notes and memories</span></div>
+<p>I wanted a place to save notes and memories and access them from other devices. That's why I made DailyEcho.</p>
+<div class="links"><a href="https://mohaktools.com/dailyecho/" target="_blank" rel="noopener">Live project ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>ChromePortal</h3><span class="kind">Link manager</span></div>
+<p>The browser bookmark bar wasn't enough for me. I wanted a more useful place to organise links, so I made ChromePortal.</p>
+<div class="links"><a href="https://mohakchoubey.github.io/chromeportal/" target="_blank" rel="noopener">Live project ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>Telebey</h3><span class="kind">A messaging experiment</span></div>
+<p>When Telegram was banned during the NEET exam period, I made my own messaging project for fun. That's how Telebey started.</p>
+<div class="links"><a href="https://mohakdev1220.github.io/telebey/" target="_blank" rel="noopener">Live project ↗</a><a href="https://github.com/mohakdev1220/telebey" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+<article class="project">
+<div class="top"><h3>Interesting Fact</h3><span class="kind">A summer experiment</span></div>
+<p>I was bored one summer and started collecting interesting facts about airplanes. The project also had a little personal inspiration: someone I wanted to impress happened to love aviation.</p>
+<div class="links"><a href="https://interesting-fact.github.io/interesting-fact.github.io/" target="_blank" rel="noopener">Live project ↗</a><a href="https://github.com/Interesting-fact/interesting-fact.github.io" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
 </section>
-
-<section class="block" id="about">
-  <div class="wrap about">
-    <div class="rv">
-      <p class="kicker">About</p>
-      <h2 class="h">Built from <em>real</em> problems.</h2>
-    </div>
-    <div class="rv d1">
-      <p>Most of what I make starts with something I needed myself: a way to track habits, a journal that stays private, a formula sheet that's quick to search, or a calculator for everyday money questions.</p>
-      <p>I'm <strong class="underline">self-taught</strong> and I like owning the whole thing, from the idea and the interface to the code behind it. I care how things look and feel, and I keep them fast, free to use, and simple to come back to.</p>
-      <div class="chips">
-        <span>Web apps</span><span>UI design</span><span>Animation</span><span>Productivity tools</span><span>Data &amp; charts</span><span>Browser experiments</span><span>Tooling</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="work">
-  <div class="wrap">
-    <p class="kicker rv">Selected work</p>
-    <h2 class="h rv">Websites &amp; <em>apps</em></h2>
-    <div class="projects" id="projectList"></div>
-  </div>
-</section>
-
-<section class="block tools-band" id="tools">
-  <div class="wrap">
-    <div class="tools-head">
-      <div class="rv">
-        <p class="kicker">MohakTools</p>
-        <h2 class="h">Every tool <em>you need.</em></h2>
-      </div>
-      <div class="big-num rv d1" data-count="150">0</div>
-    </div>
-
-    <div class="tickets" id="toolList"></div>
-
-    <div class="tools-cta rv">
-      <a class="btn light" href="https://mohaktools.com/tools/" target="_blank" rel="noopener">Open the full directory →</a>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="experiments">
-  <div class="wrap">
-    <p class="kicker rv">Experiments</p>
-    <h2 class="h rv">Play &amp; <em>prototype.</em></h2>
-    <div class="exps" id="expList"></div>
-    <div class="exp-all rv"><a class="btn" href="https://mohakdev1220.github.io/experiments" target="_blank" rel="noopener">All 15 experiments →</a></div>
-  </div>
-</section>
-
-<section class="block contact" id="contact">
-  <div class="wrap">
-    <p class="kicker rv">Contact</p>
-    <h2 class="h rv">Let's <em>build</em><br>something.</h2>
-    <div class="btns rv" id="contactLinks"></div>
-  </div>
-</section>
-
+<p class="note"><strong>I build things for myself first, then publish them for everyone.</strong> The ideas, decisions, reviews, testing and the work behind each project are mine. AI helps write the code; I take care of making the project work.</p>
 </main>
-
-<footer class="end">
-  <div class="wrap">
-    <span>© 2026 Mohak Choubey</span>
-    <span>Last updated November 2026</span>
-  </div>
-</footer>
-
-<!-- Scripts load in order after the page is parsed. main.js runs last. -->
-<script src="js/data.js" defer></script>
-<script src="js/theme.js" defer></script>
-<script src="js/render.js" defer></script>
-<script src="js/reveal.js" defer></script>
-<script src="js/main.js" defer></script>
+<footer>Made by Mohak · Learning, building, and aiming higher.</footer>
 </body>
 </html>
